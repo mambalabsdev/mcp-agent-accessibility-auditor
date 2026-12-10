@@ -1,0 +1,46 @@
+{
+  "name": "mamba-agent-accessibility-auditor",
+  "displayName": "Agent Accessibility Auditor",
+  "version": "1.3.1",
+  "description": "MCP server for the Mamba Labs Agent Accessibility Auditor actor on Apify. Domain in, whether an AI agent can read that site out: llms.txt, robots AI crawler rules, structured data and endpoints.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/agent-accessibility-auditor",
+  "repository": "https://github.com/mambalabsdev/mcp-agent-accessibility-auditor",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-crawlers",
+    "technical-seo",
+    "apify",
+    "clay"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/agent-accessibility-auditor",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-agent-accessibility-auditor/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-agent-accessibility-auditor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-agent-accessibility-auditor@1.3.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
