@@ -1,6 +1,6 @@
 {
   "name": "mcp-agent-accessibility-auditor",
-  "version": "1.3.1",
+  "version": "1.3.3",
   "description": "MCP server for the Mamba Labs Agent Accessibility Auditor actor on Apify. Domain in, whether an AI agent can read that site out: llms.txt, robots AI crawler rules, structured data and endpoints.",
   "mcpServers": {
     "mcp-agent-accessibility-auditor": {
