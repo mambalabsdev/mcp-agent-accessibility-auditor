@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs [Agent Accessibility Auditor](https://apify.com/mambalabs/agent-accessibility-auditor) actor on Apify.
 
+![Agent Accessibility Auditor output sample](docs/screenshots/agent-accessibility-auditor.png)
+
 Can an AI agent read this site? Give it a domain and it returns one flat row of 48 fields, including `top_fix`, the one change worth the most score points, covering five families of fact: the `llms.txt` family, robots AI crawler policy including the newer Content Signal directives, structured data presence and health, render mode, and machine readable endpoint discovery.
 
 ## Install
